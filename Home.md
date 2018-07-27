@@ -1,3 +1,3 @@
 ### Aproaches
-First
+[First](/adevelopers/markups/wiki/First)
 
